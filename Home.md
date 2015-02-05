@@ -7,7 +7,7 @@ This is a filter list for Adblock Plus for mostly hungarian sites. Probably not 
 A hufilter egy szűrőszabály lista, amit az Adblock Plus nevű, a böngészőbe beépülő plugin tud felhasználni arra, hogy bizonyos elemek (reklámok, trackerek, stb) megjelenését letiltsa a megtekintett oldalakon. Több listára is fel lehet iratkozni, ezek hatása ilyenkor összeadódik. A plugint [ITT](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/) lehet telepíteni, ezután a hufilterre feliratkozni [ITT](abp://subscribe/?location=https://raw.githubusercontent.com/szpeter80/hufilter/master/hufilter.txt&title=hufilter)
 
 ## Szűrési irányelvek
-A hufilter-t azért hoztam létre hogy megszűrjem vele az általam látogatott magyar oldalakat. A szűrők megírásakor elsődleges célom hogy ne okozzon működési hibát az oldal megjelenítésekor, ezért inkább kevesebbet és specifikusabban szűr. Nem cél a reklámok és más elemek totális eltüntetése, és a ráfordítható időm is véges, ezért kifejezetten nem foglalkozok a Youtube, Twitter, Facebook szűrésével. Szerencsére vannak erre jó nemzetközi listák (pl EasyList). 
+A hufilter-t azért hoztam létre hogy megszűrjem vele az általam látogatott magyar oldalakat. A szűrők megírásakor elsődleges célom hogy ne okozzon működési hibát az oldal megjelenítésekor, ezért inkább kevesebbet és specifikusabban szűr. Nem cél a reklámok és más elemek totális eltüntetése, és a ráfordítható időm is véges, ezért kifejezetten nem foglalkozok a Youtube, Twitter, Facebook szűrésével (beleértve ezek gombjait és widgetjeit más külső oldalakon). Szerencsére vannak erre jó nemzetközi listák (pl EasyList). 
 
 ## Hibabejelentés
 1. Ha valami nincs kiszűrve egy oldalon az nem hiba.
