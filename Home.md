@@ -4,9 +4,14 @@
 This is a filter list for Adblock Plus for mostly hungarian sites. Probably not useful for you :) However you can reach me in english, too.
 
 ## Mi a "hufilter" ?
-A hufilter-t azért hoztam létre hogy megszűrjem vele az általam látogatott magyar oldalakon levő reklámokat, amik nagyon lelassították a böngészőmet. A szűrők megírásakor elsődleges célom volt hogy ne okozzon működési hibát az oldal megjelenítésekor, ezért inkább kevesebbet és specifikusabban szűr. 
-Jeleneleg a szűrőben már elég sok közreműködő (pontos lista a fejlécben és a github comit log-ban) munkája van, köszönet nekik érte. 
+A hufilter-t anno azért hoztam létre hogy megszűrjem vele az általam látogatott magyar oldalakon levő reklámokat, amik nagyon lelassították a böngészőmet. A szűrők megírásakor elsődleges célom volt hogy ne okozzon működési hibát az oldal megjelenítésekor, ezért inkább kevesebbet és specifikusabban szűr.
+ 
+Jeleneleg a szűrőben inkább már a közreműködők (pontos lista a fejlécben és a github comit log-ban) munkája van, köszönet nekik érte. 
+
 A hufilter technikailag egy szöveges szűrőszabály lista, amit az Adblock Plus nevű, a böngészőbe beépülő plugin tud felhasználni arra, hogy bizonyos elemek (reklámok, trackerek, stb) megjelenését letiltsa a megtekintett oldalakon. A plugint [ITT](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/) lehet telepíteni, ezután a hufilterre feliratkozni ezen a linken lehet:  [feliratkozás (kattints a "Proceed to this site" gombra)](http://preview.tinyurl.com/adblockhu-subscribe) .
+
+Ha nem az Adblock Plus bővítményt használod, előfordulhat hogy a szabályok nem, vagy nem úgy működnek ahogy ABP alatt. Ez nem hiba.
+
 A hufilter nem foglalkozik a nemzetközi oldalak pl. Youtube, Twitter, Facebook szűrésével (beleértve ezek gombjait és widgetjeit más külső oldalakon). Viszont több listára is fel lehet iratkozni, ezek hatása ilyenkor összeadódik, a hufiltert javasolt nemzetközi listákkal kiegészíteni (pl Easylist / EasyPrivacy: https://easylist.to )
 
 ## Hibabejelentés
@@ -16,6 +21,11 @@ A hufilter nem foglalkozik a nemzetközi oldalak pl. Youtube, Twitter, Facebook 
 1. Kapcsold ki az Adblock Plus-t a Firefoxban. Ha így is rosszul jelenik meg az oldal, nem a hufilter miatt van. Nem is az Adblock+ miatt van.
 1. Nézd át az Adblock Plus konfigodat. Kapcsolj ki egy próba erejéig mindent a hufilteren kívül (saját szabályaid, más listák). Ha így megjavul, a hiba nem a hufilterben van.
 1. Ha a fentiekkel nem sikerült megoldani, akkor sajnos a hiba nagy valószínűséggel a hufilterben van. Használd az Adblock+ beépített hibajelentőjét vagy a Github Issue Tracker-ét (https://github.com/szpeter80/hufilter/issues/new), screenshotot mindenképp küldj és hasznos ha leirod pár szóban hogy mit kellene látnom rajta. Ha megadod az email címed akkor kapsz üzenetet az Adblock Plus hibabejelentő rendszertől ha fejlemény van. Én nem látom az email címedet, így nem is tudok veled közvetlenül kapcsolatba lépni sem. Ha másképp nem megy, írhatsz is a hufilter.adblock kukac gmail.com -ra, de kérlek légy türelmes, nem fogok tudni rögtön válaszolni. A "hiábás a szűrő", "nem működik", "javítsák meg" stílusú, unkonstruktív / követelőző levelek válasz nélkül a kukában végzik.
+
+## A reklámszűrés hatásai
+Ha egy jól működő szűrőt használsz, ami nem tölti le a reklámokat egy weboldalról, akkor azt az oldal tulajdonosának bevétel kiesést okoz. A reklámozók az elért közönség alapján fizetnek a felület tulajdonosának, és ha ez a szám drasztikusan lecsökken akkor az oldal bevétel nélkül marad, és akár tönkre is mehet. Ha értékesnek tartod a tartalmat, esetleg érdemes kikapcsolni a reklámblokkolót az adott oldalon vagy akár előfizetni / támogatni az oldalt valami módon.
+
+Természetesen ez nem kötelező, abszolút a Te döntésed, a hufilter és a pluginok működését nem befolyásolja.
 
 ## A kötelező jogi szöveg
 _"A szűrőre mindenki a saját felelősségére iratkozik fel, a feliratkozás terheit viseli, hasznát húzza. A szűrőre való feliratkozás a jelen oldalon közölt felhasználási feltételek automatikus elfogadását jelenti. Minden, a szerzőnek és a szerkesztőknek a hufilterrel kapcsolatosan beküldött anyag (levél, szöveg, kép, szűrőszabály stb.) a szűrő aktuális licencelésével megegyező licenc alatti közzétételnek minősül.  Mindennemű garancia, szavatosság, jótállás kizárva. Az előzetes értesítés nélküli változtatás joga fenntartva."_
