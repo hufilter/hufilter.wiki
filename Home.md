@@ -10,7 +10,7 @@ Jeleneleg a szűrőben inkább már a közreműködők (pontos lista a fejlécbe
 
 A hufilter technikailag egy szöveges szűrőszabály lista, amit az Adblock Plus nevű, a böngészőbe beépülő plugin tud felhasználni arra, hogy bizonyos elemek (reklámok, trackerek, stb) megjelenését letiltsa a megtekintett oldalakon. A plugint [ITT](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/) lehet telepíteni, ezután a hufilterre feliratkozni ezen a linken lehet:  [feliratkozás (kattints a "Proceed to this site" gombra)](http://preview.tinyurl.com/adblockhu-subscribe) .
 
-Ha nem az Adblock Plus bővítményt használod, előfordulhat hogy a szabályok nem, vagy nem úgy működnek ahogy ABP alatt. Ez nem hiba.
+Ha nem az Adblock Plus bővítményt használod, előfordulhat hogy a szabályok nem, vagy nem úgy működnek ahogy ABP alatt. Ez nem hiba. Ha esetlek Ublock-kal tapasztalsz nem várt működést, a "Értelmezze és alkalmazza a kozmetikai szűrőket" opció megváltoztatása lehet hogy segít a problémán.
 
 A hufilter nem foglalkozik a nemzetközi oldalak pl. Youtube, Twitter, Facebook szűrésével (beleértve ezek gombjait és widgetjeit más külső oldalakon). Viszont több listára is fel lehet iratkozni, ezek hatása ilyenkor összeadódik, a hufiltert javasolt nemzetközi listákkal kiegészíteni (pl Easylist / EasyPrivacy: https://easylist.to )
 
