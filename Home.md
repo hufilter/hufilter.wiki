@@ -4,17 +4,24 @@
 This is a filter list for Adblock Plus for mostly hungarian sites. Probably not useful for you :) However you can reach me in english, too.
 
 ## Mi a "hufilter" ?
-A hufilter-t anno azért hoztam létre hogy megszűrjem vele az általam látogatott magyar oldalakon levő reklámokat, amik nagyon lelassították a böngészőmet. A szűrők megírásakor elsődleges célom volt hogy ne okozzon működési hibát az oldal megjelenítésekor, ezért inkább kevesebbet és specifikusabban szűr.
+A hufilter-t anno azért hoztam létre hogy megszűrjem vele az általam látogatott magyar oldalakon levő reklámokat, amik nagyon lelassították a böngészőmet. A szűrők megírásakor elsődleges célom volt hogy ne okozzon működési hibát az oldal megjelenítésekor, ezért inkább kevesebbet és specifikusabban szűrtem.
  
 Jeleneleg a szűrőben inkább már a közreműködők (pontos lista a fejlécben és a github comit log-ban) munkája van, köszönet nekik érte. 
 
 A hufilter technikailag egy szöveges szűrőszabály lista, amit az Adblock Plus nevű, a böngészőbe beépülő plugin tud felhasználni arra, hogy bizonyos elemek (reklámok, trackerek, stb) megjelenését letiltsa a megtekintett oldalakon. A plugint [ITT](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/) lehet telepíteni, ezután a hufilterre feliratkozni ezen a linken lehet:  [feliratkozás (kattints a "Proceed to this site" gombra)](http://preview.tinyurl.com/adblockhu-subscribe) .
 
-Ha nem az Adblock Plus bővítményt használod, előfordulhat hogy a szabályok nem, vagy nem úgy működnek ahogy ABP alatt. Ez nem hiba. Ha esetlek Ublock-kal tapasztalsz nem várt működést, a "Értelmezze és alkalmazza a kozmetikai szűrőket" opció megváltoztatása lehet hogy segít a problémán.
+## Szűrési irányelvek
 
-A hufilter nem foglalkozik a nemzetközi oldalak pl. Youtube, Twitter, Facebook szűrésével (beleértve ezek gombjait és widgetjeit más külső oldalakon). Viszont több listára is fel lehet iratkozni, ezek hatása ilyenkor összeadódik, a hufiltert javasolt nemzetközi listákkal kiegészíteni (pl Easylist / EasyPrivacy: https://easylist.to )
+A hufilter szabályai alapvetően szubjektíven, saját megérzés alapján vannak összeállítva. Fenntartom hogy bármely beküldést vagy kérést elfogadjak vagy elutasítsak, akár indoklás nélkül is. Ez egy kicsit nyersen hangozhat, de fontosnak érzem hogy ebben a kérdésben mindenki tisztán lássa az álláspontomat és megelőzzük az esetleges későbbi félreértéseket. 
+ 
+A hufilter nem foglalkozik a nemzetközi social media oldalak pl. Youtube, Twitter, Facebook szűrésével (beleértve ezek gombjait és widgetjeit más külső oldalakon). Ha ezeket szeretnéd szűrni, akkor több listára is fel lehet iratkozni, ezek hatása ilyenkor összeadódik, a hufiltert javasolt nemzetközi listákkal kiegészíteni (pl Easylist / EasyPrivacy: https://easylist.to ). Azonban hiba bejelentése előtt kérlek kapcsolj ki minden más listát legalább egy próba erejéig, hogy biztosan meg tudj győződni arról hogy a hufilter okozza a bajt.
+
+Én személy szerint nem foglalkozok "ingyenfilmes" oldalak szűrésével sem. Ha küldesz be ilyen szabályt, akkor ha ránézésre nem problémás, berakom, de igazából senkinek se ajánlom hogy ilyen oldalakat nézegessen. A folyamat szerzői jogi oldalról nézve minimum szürke, és az oldalak tele vannak mindenféle kétes dologgal (ad / adware / coin bányászó kód / stb), a tartalom minősége is igen változó... Amióta van Magyarországon Netflix és HBO GO, van legális alternatívája a köztévén kívüli tartalomfogyasztásnak. 
 
 ## Hibabejelentés
+
+Ha nem az Adblock Plus bővítményt használod, előfordulhat hogy a szabályok nem, vagy nem úgy működnek ahogy ABP alatt. Ez nem hiba. Ha esetlek Ublock-kal tapasztalsz nem várt működést, a "Értelmezze és alkalmazza a kozmetikai szűrőket" opció megváltoztatása lehet hogy segít a problémán.
+
 1. Ha valami nincs kiszűrve egy oldalon az nem hiba. Új reklám kiszűrésére a legjobb mód, ha írsz egy szűrőszabályt rá és beküldöd. Ha küldesz be szűrőszabályt, amit kipróbáltál és nem teszi tönkre az oldal funkcióit, működését, akkor bekerülhet a hufilterbe.
 1. Ha bekapcsolt Adblock mellett is rengeteg reklámot látsz, először is győződj meg hogy nincs vírusod, nem támadta-e meg a géped trójai program, vagy spyware. Ha egyedül nem boldogulsz akkor fordulj szakemberhez, egy korrekt számtech boltban tudnak árajánlatot adni a géped átnézésére. Igen, árajánlatot - bár hufilter, az Adblock és a Firefox ingyen van, de ez sok-sok ember áldozatos szabadidőben végzett önzetlen társadalmi munkájának az eredménye, amiből nem szabad általánosítani.
 1. Ellenőrizd hogy a böngésződ és a pluginok naprakészek-e, azaz mindenből az utolsó kiadott stabil verzió van-e feltelepítve.
