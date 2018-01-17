@@ -35,10 +35,11 @@ Ha egy jól működő szűrőt használsz, ami nem tölti le a reklámokat egy w
 Természetesen ez nem kötelező, abszolút a Te döntésed, a hufilter és a pluginok működését nem befolyásolja.
 
 ## A kötelező jogi szöveg
-_"A szűrőre mindenki a saját felelősségére iratkozik fel, a feliratkozás terheit viseli, hasznát húzza. A szűrőre való feliratkozás a jelen oldalon közölt felhasználási feltételek automatikus elfogadását jelenti.
 
-Minden, a szerzőknek és a szerkesztőknek a hufilterrel kapcsolatosan beküldött anyag (levél, szöveg, kép, szűrőszabály stb.) a szűrő aktuális licencelésével megegyező licenc alatti közzétételnek minősül.
+_A szűrőre mindenki a saját felelősségére iratkozik fel, a feliratkozás terheit viseli, hasznát húzza. A szűrőre való feliratkozás a jelen oldalon közölt felhasználási feltételek automatikus elfogadását jelenti._
 
-Mindennemű garancia, szavatosság, jótállás kizárva. Az előzetes értesítés nélküli változtatás joga fenntartva.
+_Minden, a szerzőknek és a szerkesztőknek a hufilterrel kapcsolatosan beküldött anyag (levél, szöveg, kép, szűrőszabály stb.) a szűrő aktuális licencelésével megegyező licenc alatti közzétételnek minősül._
 
-A szerkesztők és közreműködők törvénytisztelő állampolgárok, munkájukat a legnagyobb körültekintéssel végzik abban a tekintetben, hogy az ne sértsen semmilyen hatályos törvényt vagy jogszabályt, és ilyen kérdésekben nyitottak a békés vitarendezésre. Esetleges jogi észrevételt a karbantartói elérhetőségeken vagy a Github-on lehet jelezni, a sérteni vélt joghely pontos megjelölésével (tehát konkrétan megadni hogy mely tevékenység milyen módon vélhető hogy pontosan melyik törvény vagy jogszabály melyik részét sérti). Minden ilyen bejelentés megvizsgálásra és publikálásra kerül, és törvénysértő magatartás esetén a karbantartók teljes mértékben elkötelezettek a jogszerű helyzet és viselkedés mielőbbi és teljes körű visszaállítására."_
+_Mindennemű garancia, szavatosság, jótállás kizárva. Az előzetes értesítés nélküli változtatás joga fenntartva._
+
+_A szerkesztők és közreműködők törvénytisztelő állampolgárok, munkájukat a legnagyobb körültekintéssel végzik abban a tekintetben, hogy az ne sértsen semmilyen hatályos törvényt vagy jogszabályt, és ilyen kérdésekben nyitottak a békés vitarendezésre. Esetleges jogi észrevételt a karbantartói elérhetőségeken vagy a Github-on lehet jelezni, a sérteni vélt joghely pontos megjelölésével (tehát konkrétan megadni hogy mely tevékenység milyen módon vélhető hogy pontosan melyik törvény vagy jogszabály melyik részét sérti). Minden ilyen bejelentés megvizsgálásra és publikálásra kerül, és törvénysértő magatartás esetén a karbantartók teljes mértékben elkötelezettek a jogszerű helyzet és viselkedés mielőbbi és teljes körű visszaállítására._
