@@ -4,19 +4,35 @@
 This is a filter list for Adblock Plus for mostly hungarian sites. Probably not useful for you :) However you can reach me in english, too.
 
 ## Mi a "hufilter" ?
-A hufilter-t anno azért hoztam létre hogy megszűrjem vele az általam látogatott magyar oldalakon levő reklámokat, amik nagyon lelassították a böngészőmet. A szűrők megírásakor elsődleges célom volt hogy ne okozzon működési hibát az oldal megjelenítésekor, ezért inkább kevesebbet és specifikusabban szűrtem.
- 
-Jeleneleg a szűrőben inkább már a közreműködők (pontos lista a fejlécben és a github comit log-ban) munkája van, köszönet nekik érte. 
+A hufilter-t anno (talán 2008 körül) azért hoztam létre hogy megszűrjem vele az általam látogatott magyar oldalakon levő reklámokat, amik nagyon lelassították a böngészőmet. A szűrők megírásakor elsődleges célom volt hogy ne okozzon működési hibát az oldal megjelenítésekor, ezért inkább kevesebbet és specifikusabban szűrtem.
+
+Jeleneleg a hufilterben inkább már a közreműködők (pontos lista a fejlécben és a github comit log-ban) munkája van, köszönet nekik érte. A szűrés nem korlátozódik kizárólag csak reklámokra, más tartalmi elemeket is módosíthat.
 
 A hufilter technikailag egy szöveges szűrőszabály lista, amit az Adblock Plus nevű, a böngészőbe beépülő plugin tud felhasználni arra, hogy bizonyos elemek (reklámok, trackerek, stb) megjelenését letiltsa a megtekintett oldalakon. A plugint [ITT](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/) lehet telepíteni, ezután a hufilterre feliratkozni ezen a linken lehet:  [feliratkozás (kattints a "Proceed to this site" gombra)](http://preview.tinyurl.com/adblockhu-subscribe) .
 
+
+Természetesen a magyar tartalmakat szűrő szűrőt bárki készíthet, alább az ismert szűrők listája. Ezek nem állnak semmilyen kapcsolatban a hufilterrel és nem tudom hogy vannak-e fejlesztve és karbantartva egyáltalán, és ha igen akkor milyen módon. Ha tudsz olyanról ami lemaradt, írd meg kérlek Github Issue-ben vagy a karbantartói elérhetőségeken.
+
+https://ajnasz.hu/adblock
+https://www.webmaster442.hu/programjaim/hufilter-ext/
+
+Ha Androidon szűrnél, esetleg érdemes kipróbálni ezeket (még nem teszeltem):
+http://blokada.org/hu/index.html
+https://adblockplus.org/hu/android
+ 
 ## Szűrési irányelvek
 
-A hufilter szabályai alapvetően szubjektíven, saját megérzés alapján vannak összeállítva. Fenntartom hogy bármely beküldést vagy kérést elfogadjak vagy elutasítsak, akár indoklás nélkül is. Ez egy kicsit nyersen hangozhat, de fontosnak érzem hogy ebben a kérdésben mindenki tisztán lássa az álláspontomat és megelőzzük az esetleges későbbi félreértéseket. 
- 
+A hufilter szabályai alapvetően szubjektíven, saját megérzés alapján vannak összeállítva. Fenntartom hogy bármely beküldést vagy kérést elfogadjak vagy elutasítsak, akár indoklás nélkül is. A szűrési irányelvek nem kőbe vésett szabályok, hanem inkább egy általános tájékoztató a főbb mögöttes elvekről - szélsőséges esetben akár olyan szűrőszabály is bekerülhet, ami nem indokolható az irányelvekkel vagy ellenkezik velük.  Ez egy kicsit nyersen hangozhat, de fontosnak érzem hogy ebben a kérdésben mindenki tisztán lássa az álláspontomat és megelőzzük az esetleges későbbi félreértéseket.
+
+A szűrőszabályokat beküldők az itt leírtakat elfogadják és egyetértenek vele. 
+
+A hufilternek nem célja semelyik oldal működésének tönkretétele vagy ellehetetlenítése, bár néha megeshet hogy egy-egy nem kívánatos tartalmat szűrő szabály sajnos olyan bonyolult, hogy összeakad a reklámtól független funkciókkal.
+
+A hufilter nem foglalkozik meghívásos oldalak szűrésével. Az indok egyszerű: nincs gyors és egyszerű mód a beküldött szabályok ellenőrzésére. És kérlek ne küldj meghívót sem.
+
 A hufilter nem foglalkozik a nemzetközi social media oldalak pl. Youtube, Twitter, Facebook szűrésével (beleértve ezek gombjait és widgetjeit más külső oldalakon). Ha ezeket szeretnéd szűrni, akkor több listára is fel lehet iratkozni, ezek hatása ilyenkor összeadódik, a hufiltert javasolt nemzetközi listákkal kiegészíteni (pl Easylist / EasyPrivacy: https://easylist.to ). Azonban hiba bejelentése előtt kérlek kapcsolj ki minden más listát legalább egy próba erejéig, hogy biztosan meg tudj győződni arról hogy a hufilter okozza a bajt.
 
-Én személy szerint nem foglalkozok "ingyenfilmes" oldalak szűrésével sem. Ha küldesz be ilyen szabályt, akkor ha ránézésre nem problémás, berakom, de igazából senkinek se ajánlom hogy ilyen oldalakat nézegessen. A folyamat szerzői jogi oldalról nézve minimum szürke, és az oldalak tele vannak mindenféle kétes dologgal (ad / adware / coin bányászó kód / stb), a tartalom minősége is igen változó... Amióta van Magyarországon Netflix és HBO GO, van legális alternatívája a köztévén kívüli tartalomfogyasztásnak. 
+Én személy szerint nem foglalkozok "ingyenfilmes" oldalak szűrésével sem. Ha küldesz be ilyen szabályt, akkor ha ránézésre nem problémás, berakom, de igazából senkinek se ajánlom hogy ilyen oldalakat nézegessen. A folyamat szerzői jogi oldalról nézve minimum szürke, és az oldalak tele vannak mindenféle kétes dologgal (ad / adware / coin bányászó kód / stb), a tartalom minősége is igen változó... Amióta van Magyarországon Spotify, Netflix és HBO GO, van legális alternatívája a közmédián kívüli tartalomfogyasztásnak. 
 
 ## Hibabejelentés
 
