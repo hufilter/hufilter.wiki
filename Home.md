@@ -13,12 +13,12 @@ A hufilter technikailag egy szöveges szűrőszabály lista, amit az Adblock Plu
 
 Természetesen a magyar tartalmakat szűrő szűrőt bárki készíthet, alább az ismert szűrők listája. Ezek nem állnak semmilyen kapcsolatban a hufilterrel és nem tudom hogy vannak-e fejlesztve és karbantartva egyáltalán, és ha igen akkor milyen módon. Ha tudsz olyanról ami lemaradt, írd meg kérlek Github Issue-ben vagy a karbantartói elérhetőségeken.
 
-https://ajnasz.hu/adblock
-https://www.webmaster442.hu/programjaim/hufilter-ext/
+(https://ajnasz.hu/adblock)
+(https://www.webmaster442.hu/programjaim/hufilter-ext/)
 
 Ha Androidon szűrnél, esetleg érdemes kipróbálni ezeket (még nem teszeltem):
-http://blokada.org/hu/index.html
-https://adblockplus.org/hu/android
+(http://blokada.org/hu/index.html)
+(https://adblockplus.org/hu/android)
  
 ## Szűrési irányelvek
 
