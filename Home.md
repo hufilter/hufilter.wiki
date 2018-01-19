@@ -4,9 +4,24 @@
 This is a filter list for Adblock Plus for mostly hungarian sites. Probably not useful for you :) However you can reach me in english, too.
 
 ## Mi a "hufilter" ?
-A hufilter-t anno (talán 2008 körül) azért hoztam létre hogy megszűrjem vele az általam látogatott magyar oldalakon levő reklámokat, amik nagyon lelassították a böngészőmet. A szűrők megírásakor elsődleges célom volt hogy ne okozzon működési hibát az oldal megjelenítésekor, ezért inkább kevesebbet és specifikusabban szűrtem.
+A hufilter-t anno (talán 2008 körül) azért hoztam létre hogy megszűrjem vele az általam látogatott magyar oldalakon levő reklámokat, amik nagyon lelassították a böngészőmet. 
 
-Jeleneleg a hufilterben inkább már a közreműködők (pontos lista a fejlécben és a github comit log-ban) munkája van, köszönet nekik érte. A szűrés nem korlátozódik kizárólag csak reklámokra, más tartalmi elemeket is módosíthat.
+Jeleneleg a hufilterben inkább már a közreműködők munkája van. A Github commit history-n kívül tőlük kaptam segítséget / beküldéseket korábban (eddig a szűrőben voltak közvetlenül listázva):
+
+* Erdős Árpád.
+* hdc
+* Keresztfalvi Béla
+* S.L.
+* Kovi
+* Bortnyák Roland
+* zamiere
+* Famlam
+* Ares2
+* Kovacs Attila
+
+Köszönet nekik érte! 
+
+A szűrők megírásakor elsődleges célom volt hogy ne okozzon működési hibát az oldal megjelenítésekor, ezért inkább kevesebbet és specifikusabban szűrtem. A szűrés mostmár nem korlátozódik kizárólag csak reklámokra, más tartalmi elemeket is módosíthat.
 
 A hufilter technikailag egy szöveges szűrőszabály lista, amit az Adblock Plus nevű, a böngészőbe beépülő plugin tud felhasználni arra, hogy bizonyos elemek (reklámok, trackerek, stb) megjelenését letiltsa a megtekintett oldalakon. A plugint [ITT](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/) lehet telepíteni, ezután a hufilterre feliratkozni ezen a linken lehet:  [feliratkozás (kattints a "Proceed to this site" gombra)](http://preview.tinyurl.com/adblockhu-subscribe) .
 
@@ -17,7 +32,7 @@ Természetesen a magyar tartalmakat szűrő szűrőt bárki készíthet, alább 
 
 [https://www.webmaster442.hu/programjaim/hufilter-ext/](https://www.webmaster442.hu/programjaim/hufilter-ext/)
 
-Ha Androidon szűrnél, esetleg érdemes kipróbálni ezeket (még nem teszeltem):
+Ha Androidon szűrnél tartalmat, esetleg érdemes kipróbálni ezeket (még nem teszeltem):
 
 [http://blokada.org/hu/index.html](http://blokada.org/hu/index.html)
 
@@ -36,6 +51,22 @@ A hufilter nem foglalkozik meghívásos oldalak szűrésével. Az indok egyszer�
 A hufilter nem foglalkozik a nemzetközi social media oldalak pl. Youtube, Twitter, Facebook szűrésével (beleértve ezek gombjait és widgetjeit más külső oldalakon). Ha ezeket szeretnéd szűrni, akkor több listára is fel lehet iratkozni, ezek hatása ilyenkor összeadódik, a hufiltert javasolt nemzetközi listákkal kiegészíteni (pl Easylist / EasyPrivacy: https://easylist.to ). Azonban hiba bejelentése előtt kérlek kapcsolj ki minden más listát legalább egy próba erejéig, hogy biztosan meg tudj győződni arról hogy a hufilter okozza a bajt.
 
 Én személy szerint nem foglalkozok "ingyenfilmes" oldalak szűrésével sem. Ha küldesz be ilyen szabályt, akkor ha ránézésre nem problémás, berakom, de igazából senkinek se ajánlom hogy ilyen oldalakat nézegessen. A folyamat szerzői jogi oldalról nézve minimum szürke, és az oldalak tele vannak mindenféle kétes dologgal (ad / adware / coin bányászó kód / stb), a tartalom minősége is igen változó... Amióta van Magyarországon Spotify, Netflix és HBO GO, van legális alternatívája a közmédián kívüli tartalomfogyasztásnak. 
+
+## Szűrőszabályok szerkesztése, beküldése, módosítása
+
+A szabályok szintakszisa jelenleg az Adblock Plus pluginét követi, a leírást [ITT](https://adblockplus.org/en/filters) találod. 
+
+Ha van időd, [ezzel](https://arestwo.org/famlam/redundantRuleChecker.html) a segédprogrammal ellenőrizni lehet a szűrőt. Az ellenőrzőt nem én írtam, köszi "Famlam"! Az ellenőrzés eredményét alaposan meg kell vizsgálni, mielőtt arra alapozva a hufiltert módosítod, mert a program tévedhet is, illetve bizonyos funkciói csak tippeket adnak hogy mit érdemes jobban megvizsgálni az ezernyi kódsor közül.
+
+1. A beküldésért felelősséget vállalsz, elérhetőséggel (Github account elég) arra az esetre ha probléma vagy megkeresés lenne a munkáddal kapcsolatban. Anonim beküldések válasz nélkül el lesznek utasítva.  
+1. Elfogadod hogy a közreműködésed, ha bekerül, a hufilter mindenkori licenszelésével megegyező licensz alatt kerül publikálásra.
+1. Elfogadod a fenti szűrési irányelveket, és azt is, hogy munkád hogy attól függetlenül is kerülhet elfogadásra vagy elutasításra
+1. Teszteled a beküldést hogy legjobb tudásod szerint ne okozzon működésbeli problémát az érintett oldalakon
+1. Ne küldj whitelist-et. A hufilter már így is bonyolult, de whitelistekkel egyenesen átláthatatlan lenne. Szűrj specifikusabban, még akkor is ha így több szabály keletkezik. 
+1. Ne küldj nyomós ok nélkül teljes domaint tiltó szabályt
+1. A legjobb ha Github PR-ben (Pull Request) küldöd, mindenképpen megjegyzéssel ellátva (pontosan mit és miért módosít) Az érintett oldalak jelentős részét nem látogatom személyesen, így ez nagyon fontos információ számomra
+
+
 
 ## Hibabejelentés
 
