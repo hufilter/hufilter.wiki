@@ -19,7 +19,9 @@ A hufilter egy közösségi projekt egy magyar szűrőlista létrehozására és
 
 Köszönet nekik érte! 
 
-A hufilter technikailag egy szöveges szűrőszabály lista, amit az Adblock Plus nevű, a böngészőbe beépülő plugin tud felhasználni arra, hogy bizonyos elemek (reklámok, trackerek, stb) megjelenését letiltsa a megtekintett oldalakon. A plugint [ITT](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/) lehet telepíteni, ezután a hufilterre feliratkozni ezen a linken lehet:  [feliratkozás (kattints a "Proceed to this site" gombra)](http://preview.tinyurl.com/adblockhu-subscribe) .
+A hufilter technikailag egy szöveges szűrőszabály lista, amit az Adblock Plus nevű, a böngészőbe beépülő plugin tud felhasználni arra, hogy bizonyos elemek (reklámok, trackerek, stb) megjelenését letiltsa a megtekintett oldalakon. A plugint [ITT](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/) lehet telepíteni, ezután a hufilterre feliratkozni úgy lehet, ha az ABP-ben felveszed ezt új szűrőként:
+
+```https://raw.githubusercontent.com/hufilter/hufilter/master/hufilter.txt```
 
 
 Természetesen a magyar tartalmakat szűrő szűrőt bárki készíthet, alább az ismert szűrők listája. Ezek nem állnak semmilyen kapcsolatban a hufilterrel és nem tudni hogy vannak-e fejlesztve és karbantartva egyáltalán, és ha igen akkor milyen módon. Ha tudsz olyanról ami lemaradt, írd meg kérlek Github Issue-ben.
