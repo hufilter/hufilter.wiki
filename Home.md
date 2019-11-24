@@ -28,9 +28,13 @@ Természetesen a magyar tartalmakat szűrő szűrőt bárki készíthet, alább 
 
 [https://ajnasz.hu/adblock](https://ajnasz.hu/adblock)
 
-[https://www.webmaster442.hu/programjaim/hufilter-ext/](https://www.webmaster442.hu/programjaim/hufilter-ext/)
+Nem Adblock szűrő, Ublock
+
+[https://www.webmaster442.hu/programjaim/%c2%b5block-filter/](https://www.webmaster442.hu/programjaim/%c2%b5block-filter/)
 
 Ha Androidon szűrnél tartalmat, esetleg érdemes kipróbálni ezeket (a hufilter csapat nem tesztelte):
+
+[AdGuard for Android](https://adguard.com/en/adguard-android/overview.html)
 
 [http://blokada.org/hu/index.html](http://blokada.org/hu/index.html)
 
