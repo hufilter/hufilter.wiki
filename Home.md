@@ -19,27 +19,50 @@ A hufilter egy közösségi projekt egy magyar szűrőlista létrehozására és
 
 Köszönet nekik érte! 
 
-A hufilter technikailag egy szöveges szűrőszabály lista, amit az Adblock Plus nevű, a böngészőbe beépülő plugin tud felhasználni arra, hogy bizonyos elemek (reklámok, trackerek, stb) megjelenését letiltsa a megtekintett oldalakon. A plugint [ITT](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/) lehet telepíteni, ezután a hufilterre feliratkozni úgy lehet, ha az ABP-ben felveszed ezt új szűrőként:
+A hufilter technikailag egy szöveges szűrőszabály lista, amit egy reklámblokkoló tud felhasználni arra, hogy bizonyos elemek (reklámokat, trackereket, stb) megjelenését vagy funkcionalitását letiltsa a megtekintett oldalakon.
 
-```https://raw.githubusercontent.com/hufilter/hufilter/master/hufilter.txt```
+## Ajánlott reklámblokkolók
 
+Íme egy összegzés az ajánlott reklámblokkolókról. A legtöbb elérhető magyar nyelven is.
 
-Természetesen a magyar tartalmakat szűrő szűrőt bárki készíthet, alább az ismert szűrők listája. Ezek nem állnak semmilyen kapcsolatban a hufilterrel és nem tudni hogy vannak-e fejlesztve és karbantartva egyáltalán, és ha igen akkor milyen módon. Ha tudsz olyanról ami lemaradt, írd meg kérlek Github Issue-ben.
+- Rendszerszintű blokkoláshoz:
+  - Ezek a programok az operációs rendszer szintjén blokkolják a reklámokat.
+  - Windows
+    - [AdGuard for Windows](https://adguard.com/en/adguard-windows/overview.html) (fizetős)
+  - Mac
+    - [AdGuard for Mac](https://adguard.com/en/adguard-mac/overview.html) (fizetős)
+  - Mobiltelefon
+    - [AdGuard for Android](https://adguard.com/en/adguard-android/overview.html) (fizetős)
+    - [Blokada](https://blokada.org/)
+    - Ezeket külön APK-val kell telepíteni, mivel a Google kitiltotta őket a Play Áruházból (tippelj, miért).
 
-[https://ajnasz.hu/adblock](https://ajnasz.hu/adblock)
+- Chrome alapú böngészökhöz:
+  - [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=hu)
+  - [AdGuard](https://chrome.google.com/webstore/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg?hl=hu)
+  - [Adblock Plus](https://chrome.google.com/webstore/detail/adblock-plus-free-ad-bloc/cfhdojbkjhnklbpkdaibdccddilifddb?hl=hu)
 
-Nem Adblock szűrő, Ublock
+- Firefoxhoz:
+  - [uBlock Origin](https://addons.mozilla.org/hu/firefox/addon/ublock-origin/)
+  - [AdGuard](https://addons.mozilla.org/hu/firefox/addon/adguard-adblocker/)
+  - [Adblock Plus](https://addons.mozilla.org/hu/firefox/addon/adblock-plus/)
+  - [Facebook Container](https://addons.mozilla.org/hu/firefox/addon/facebook-container/)  (ezt ajánlott telepíteni a reklámblokkoló mellé)
 
-[https://www.webmaster442.hu/programjaim/%c2%b5block-filter/](https://www.webmaster442.hu/programjaim/%c2%b5block-filter/)
+- Hálózati szintű blokkoláshoz:
+  - [AdGuard DNS](https://adguard.com/en/adguard-dns/overview.html)
+  - [Pi-hole](https://pi-hole.net/)
+  - [AdGuard Home](https://adguard.com/en/adguard-home/overview.html)
 
-Ha Androidon szűrnél tartalmat, esetleg érdemes kipróbálni ezeket (a hufilter csapat nem tesztelte):
+- Mobiltelefonhoz
+  - Lehetőség szerint rendszerszintű/hálózatszintű blokkolást is használj mobilhoz.
+  - A mobilos Firefox támogatja a kiegészítőket, így az előbb felsorolt kiegészítők telepíthetők hozzá.
+  - Használj olyan böngészőt, ami blokkolja a reklámokat, pl. Opera, Brave.
 
-[AdGuard for Android](https://adguard.com/en/adguard-android/overview.html)
+### Megjegyzések
+- A fizetős programok meg vannak jelölve fizetősként a listában, próbaidő alatt kipróbálhatók. Döntsd el, neked megérik-e.
+- Az AdBlock Plus bővítmény az uBlockkal és az AdGuarddal szemben kevesebb szűrést tud (pl. nem tud inline scripteket szűrni, amiket arra használnak, hogy "kapcsold ki a reklámblokkolót" üzeneteket jelenítsenek meg, és meggátolhatják, hogy hozzáférj az oldalhoz).
+- Bizonyos reklámblokkolókhoz hozzá kell adnod külön a hufiltert.
+- A hálózati szintű blokkoláshoz a hufilter-dns.txt szűrőt használd.
 
-[http://blokada.org/hu/index.html](http://blokada.org/hu/index.html)
-
-[https://adblockplus.org/hu/android](https://adblockplus.org/hu/android)
- 
 ## Szűrési irányelvek
 
 A szűrés nem korlátozódik kizárólag csak reklámokra, más tartalmi elemeket is módosíthat.
