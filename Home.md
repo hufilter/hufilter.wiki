@@ -42,7 +42,7 @@ A hufilter technikailag egy szöveges szűrőszabály lista, amit egy reklámblo
     - [Blokada](https://blokada.org/)
     - Ezeket külön APK-val kell telepíteni, mivel a Google kitiltotta őket a Play Áruházból (tippelj, miért).
 
-- Chrome alapú böngészökhöz:
+- Chrome alapú böngészőkhöz:
   - [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=hu)
   - [AdGuard](https://chrome.google.com/webstore/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg?hl=hu)
   - [Adblock Plus](https://chrome.google.com/webstore/detail/adblock-plus-free-ad-bloc/cfhdojbkjhnklbpkdaibdccddilifddb?hl=hu)
@@ -65,9 +65,9 @@ A hufilter technikailag egy szöveges szűrőszabály lista, amit egy reklámblo
 
 ### Megjegyzések
 - A fizetős programok meg vannak jelölve fizetősként a listában, próbaidő alatt kipróbálhatók. Döntsd el, neked megérik-e.
-- Az AdBlock Plus bővítmény az uBlockkal és az AdGuarddal szemben kevesebb szűrést tud (pl. nem tud inline scripteket szűrni, amiket arra használnak, hogy "kapcsold ki a reklámblokkolót" üzeneteket jelenítsenek meg, és meggátolhatják, hogy hozzáférj az oldalhoz).
-- Bizonyos reklámblokkolókhoz hozzá kell adnod külön a hufiltert.
-- A hálózati szintű blokkoláshoz a hufilter-dns.txt szűrőt használd.
+- Az AdBlock Plus bővítmény az uBlockkal és az AdGuarddal szemben kevesebb szűrést tud (pl. nem tud inline scripteket szűrni, amiket arra is használnak, hogy "kapcsold ki a reklámblokkolót" üzeneteket jelenítsenek meg, és meggátolhatják, hogy hozzáférj az oldalhoz).
+- Bizonyos reklámblokkolókhoz elképzelhető, hogy hozzá kell adnod külön a hufiltert, mivel nincs a telepített szűrők között.
+- A hálózati szintű blokkoláshoz a hufilter-dns.txt szűrőt használd (lásd az előző fejezetben).
 
 ## Szűrési irányelvek
 
