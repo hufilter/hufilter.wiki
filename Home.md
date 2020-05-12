@@ -21,6 +21,12 @@ Köszönet nekik érte!
 
 A hufilter technikailag egy szöveges szűrőszabály lista, amit egy reklámblokkoló tud felhasználni arra, hogy bizonyos elemek (reklámokat, trackereket, stb) megjelenését vagy funkcionalitását letiltsa a megtekintett oldalakon.
 
+### Milyen hufilter változatok vannak?
+- [hufilter.txt](https://raw.githubusercontent.com/hufilter/hufilter/master/hufilter.txt)
+  - Ez az alap szűrő, minden szabállyal.
+- [hufilter-dns.txt](https://raw.githubusercontent.com/hufilter/hufilter/master/hufilter-dns.txt)
+  - Domain alapú szűrő, kevesebb szabállyal. Tipikusan hálózati szintű blokkoláshoz ajánlott, pl. Pi-hole mellé.
+
 ## Ajánlott reklámblokkolók
 
 Íme egy összegzés az ajánlott reklámblokkolókról. A legtöbb elérhető magyar nyelven is.
