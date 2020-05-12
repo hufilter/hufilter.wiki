@@ -32,7 +32,7 @@ A hufilter technikailag egy szöveges szűrőszabály lista, amit egy reklámblo
 Íme egy összegzés az ajánlott reklámblokkolókról. A legtöbb elérhető magyar nyelven is.
 
 - Rendszerszintű blokkoláshoz:
-  - Ezek a programok az operációs rendszer szintjén blokkolják a reklámokat.
+  - Ezek a programok az operációs rendszer szintjén blokkolják a reklámokat. Az a nagy előnyük, hogy nincsenek kiszolgáltatva a böngésző API-jának és több programot is meg tudnak szűrni.
   - Windows
     - [AdGuard for Windows](https://adguard.com/en/adguard-windows/overview.html) (fizetős)
   - Mac
@@ -54,6 +54,7 @@ A hufilter technikailag egy szöveges szűrőszabály lista, amit egy reklámblo
   - [Facebook Container](https://addons.mozilla.org/hu/firefox/addon/facebook-container/)  (ezt ajánlott telepíteni a reklámblokkoló mellé)
 
 - Hálózati szintű blokkoláshoz:
+  - Ezeket érdemes úgy beállítani, hogy a routered szintjén blokkoljanak, és akkor az összes csatlakozott eszközre kihatással lesznek.
   - [AdGuard DNS](https://adguard.com/en/adguard-dns/overview.html)
   - [Pi-hole](https://pi-hole.net/)
   - [AdGuard Home](https://adguard.com/en/adguard-home/overview.html)
