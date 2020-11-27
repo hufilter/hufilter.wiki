@@ -1,65 +1,60 @@
+![hufilter](https://i.ibb.co/QnscqN5/hufilter.png)
+
 # Üdv a hufilter honlapján!
 
 ## For non-hungarian speakers
 This is a filter list for Adblock Plus for mostly hungarian sites. Probably not useful for you :) However you can try to reach the team in english, too.
 
-## Mi a "hufilter" ?
-A hufilter egy közösségi projekt egy magyar szűrőlista létrehozására és karbantartására. A Github commit history-n kívül az alábbi személyek járultak hozzá (a Github előtt a szűrőben voltak közvetlenül listázva):
-
-* Erdős Árpád.
-* hdc
-* Keresztfalvi Béla
-* S.L.
-* Kovi
-* Bortnyák Roland
-* zamiere
-* Famlam
-* Ares2
-* Kovacs Attila
-
-Köszönet nekik érte! 
-
-A hufilter technikailag egy szöveges szűrőszabály lista, amit egy reklámblokkoló tud felhasználni arra, hogy bizonyos elemek (reklámokat, trackereket, stb) megjelenését vagy funkcionalitását letiltsa a megtekintett oldalakon.
+## Mi a hufilter?
+A hufilter egy közösségi projekt, melynek célja egy olyan adblock szűrőlista létrehozása és karbantartása, amely arra készült, hogy a magyar nyelvű weboldalakról eltávolítsa a hirdetésket, az irritáló elemeket, valamint a különböző nyomkövető eszközöket. A hufilter technikailag egy szöveges szűrőszabály lista, amit egy reklámblokkoló tud felhasználni arra, hogy bizonyos elemek (pl. reklámokat, trackereket, stb) megjelenését vagy funkcionalitását letiltsa a megtekintett oldalakon.
 
 ### Milyen hufilter változatok vannak?
-- [hufilter.txt](https://raw.githubusercontent.com/hufilter/hufilter/master/hufilter.txt)
-  - Ez az alap szűrő, minden szabállyal.
-- [hufilter-dns.txt](https://raw.githubusercontent.com/hufilter/hufilter/master/hufilter-dns.txt)
-  - Domain alapú szűrő, kevesebb szabállyal. Tipikusan hálózati szintű blokkoláshoz ajánlott, pl. Pi-hole mellé.
 
-## Ajánlott reklámblokkolók
+Jelenleg az alábbi hirdetésblokkolókat támogatjuk:
+* ![](https://i.ibb.co/wy0Xqjm/ab.png) [AdBlock](https://getadblock.com/) ([Feliratkozás](https://subscribe.adblockplus.org?location=https%3A%2F%2Fraw.githubusercontent.com%2Fhufilter%2Fhufilter%2Fmaster%2Fhufilter.txt&amp;title=hufilter))
+* ![](https://i.ibb.co/VWkXHfW/abp.png) [Adblock Plus](https://adblockplus.org) ([Feliratkozás](https://subscribe.adblockplus.org?location=https%3A%2F%2Fraw.githubusercontent.com%2Fhufilter%2Fhufilter%2Fmaster%2Fhufilter.txt&amp;title=hufilter))
+* ![](https://i.ibb.co/MskKKGZ/ublock.png) [uBlock Origin](https://github.com/gorhill/uBlock) ([Feliratkozás](https://subscribe.adblockplus.org?location=https%3A%2F%2Fraw.githubusercontent.com%2Fhufilter%2Fhufilter%2Fmaster%2Fhufilter-ublock.txt&amp;title=hufilter))
+* ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard](https://adguard.com) ([Feliratkozás](https://subscribe.adblockplus.org?location=https%3A%2F%2Fraw.githubusercontent.com%2Fhufilter%2Fhufilter%2Fmaster%2Fhufilter-adguard.txt&amp;title=hufilter))
+* ![](https://i.ibb.co/P57DX8R/ad-ultimate.png) [AdBlocker Ultimate](https://adblockultimate.net/) ([Feliratkozás](https://subscribe.adblockplus.org?location=https%3A%2F%2Fraw.githubusercontent.com%2Fhufilter%2Fhufilter%2Fmaster%2Fhufilter.txt&amp;title=hufilter))
 
-Íme egy összegzés az ajánlott reklámblokkolókról. A legtöbb elérhető magyar nyelven is.
+DNS szűrés:
+* ![](https://i.ibb.co/qmmnw2Q/pihole.png) [Pi-hole](https://pi-hole.net/) ([Szűrő link](https://raw.githubusercontent.com/hufilter/hufilter/master/hufilter-dns.txt))
+* ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard Home](https://adguard.com/en/adguard-home/overview.html) ([Szűrő link](https://raw.githubusercontent.com/hufilter/hufilter/master/hufilter-dns.txt))
 
-- Rendszerszintű blokkoláshoz:
-  - Ezek a programok az operációs rendszer szintjén blokkolják a reklámokat. Az a nagy előnyük, hogy nincsenek kiszolgáltatva a böngésző API-jának és több programot is meg tudnak szűrni.
-  - Windows
-    - [AdGuard for Windows](https://adguard.com/en/adguard-windows/overview.html) (fizetős)
-  - Mac
-    - [AdGuard for Mac](https://adguard.com/en/adguard-mac/overview.html) (fizetős)
-  - Mobiltelefon
-    - [AdGuard for Android](https://adguard.com/en/adguard-android/overview.html) (fizetős)
-    - [Blokada](https://blokada.org/)
-    - Ezeket külön APK-val kell telepíteni, mivel a Google kitiltotta őket a Play Áruházból (tippelj, miért).
+## Picit a reklámblokkolókról
 
-- Chrome alapú böngészőkhöz:
-  - [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=hu)
-  - [AdGuard](https://chrome.google.com/webstore/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg?hl=hu)
-  - [Adblock Plus](https://chrome.google.com/webstore/detail/adblock-plus-free-ad-bloc/cfhdojbkjhnklbpkdaibdccddilifddb?hl=hu)
+Többféle reklámblokkoló program létezik, az alábbi fejezetben segítünk ezen nagyjából eligazodni.
 
-- Firefoxhoz:
-  - [uBlock Origin](https://addons.mozilla.org/hu/firefox/addon/ublock-origin/)
-  - [AdGuard](https://addons.mozilla.org/hu/firefox/addon/adguard-adblocker/)
-  - [Adblock Plus](https://addons.mozilla.org/hu/firefox/addon/adblock-plus/)
-  - [Facebook Container](https://addons.mozilla.org/hu/firefox/addon/facebook-container/)  (ezt ajánlott telepíteni a reklámblokkoló mellé)
+- Rendszerszintű blokkolók
+  - Ezek a programok operációs rendszer szinten blokkolják a reklámokat. A nagy előnyük, hogy nincsenek kiszolgáltatva a böngésző API-jának, ezáltal gyorsabbak is, valamint nem csak az adott böngészőt képesek szűrni, hanem a rendszeren futó valamennyi programot is (pl. mobilon az alkalmazásokon belül blokkolhatók hirdetések, vagy Windowson a Steam browseren belül).
+  - Példák:
+     - Windows
+       - [AdGuard for Windows](https://adguard.com/en/adguard-windows/overview.html) (fizetős)
+     - Mac
+       - [AdGuard for Mac](https://adguard.com/en/adguard-mac/overview.html) (fizetős)
+     - Mobil
+       - [AdGuard for Android](https://adguard.com/en/adguard-android/overview.html) (fizetős)
+       - [Blokada](https://blokada.org/)
+- Böngésző kiegészítők:
+  - Ezek a reklámblokkolók kiegészítőként szolgálnak egy adott böngészőhöz (pl. Chrome vagy Firefox). Szépen teszik a dolgukat, szinte mindegyik ingyenes, azonban csak az adott böngészőben működnek és ezáltal ki is vannak szolgáltava annak, aki az adott böngészőt fejleszti (pl. Google).
+    - Példák:
+      - Chromium alapú böngészőkhöz (ilyen pl. Google Chrome, Edge, Opera, stb.):
+        - [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=hu)
+        - [AdGuard](https://chrome.google.com/webstore/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg?hl=hu)
+        - [Adblock Plus](https://chrome.google.com/webstore/detail/adblock-plus-free-ad-bloc/cfhdojbkjhnklbpkdaibdccddilifddb?hl=hu)
+      - Firefoxhoz:
+        - [uBlock Origin](https://addons.mozilla.org/hu/firefox/addon/ublock-origin/)
+        - [AdGuard](https://addons.mozilla.org/hu/firefox/addon/adguard-adblocker/)
+        - [Adblock Plus](https://addons.mozilla.org/hu/firefox/addon/adblock-plus/)
+        - [Facebook Container](https://addons.mozilla.org/hu/firefox/addon/facebook-container/)  (ezt ajánlott telepíteni a reklámblokkoló mellé)
+- Hálózati szintű blokkolók:
+  - Ezek a blokkolók hálózati szinten működnek (pl. a router szintjén). Segítségükkel a különböző reklámszerverek, tracker szerverek tilthatók le. Ezek nem képesek úgynevezett kozmetikai szűrések végrehajtására, tehát ha lehetséges, ajánlott mellettük az eszközökre az előbb említett rendszerszintű vagy böngészőbővítmény verziók telepítése, amik a kozmetikai szűrést is el tudják végezni, így végeredményében a blokkolás minősége is jobb lesz.
+  - Példák:
+     - [AdGuard DNS](https://adguard.com/en/adguard-dns/overview.html)
+     - [Pi-hole](https://pi-hole.net/)
+     - [AdGuard Home](https://adguard.com/en/adguard-home/overview.html)
 
-- Hálózati szintű blokkoláshoz:
-  - Ezeket érdemes úgy beállítani, hogy a routered szintjén blokkoljanak, és akkor az összes csatlakozott eszközre kihatással lesznek.
-  - [AdGuard DNS](https://adguard.com/en/adguard-dns/overview.html)
-  - [Pi-hole](https://pi-hole.net/)
-  - [AdGuard Home](https://adguard.com/en/adguard-home/overview.html)
-
-- Mobiltelefonhoz
+- Mobiltelefonok célszerű beállítása:
   - Lehetőség szerint rendszerszintű/hálózatszintű blokkolást is használj mobilhoz.
   - A mobilos Firefox támogatja a kiegészítőket, így az előbb felsorolt kiegészítők telepíthetők hozzá.
   - Használj olyan böngészőt, ami blokkolja a reklámokat, pl. Opera, Brave.
@@ -127,3 +122,19 @@ _Minden, a szerzőknek és a szerkesztőknek a hufilterrel kapcsolatosan beküld
 _Mindennemű garancia, szavatosság, jótállás kizárva. Az előzetes értesítés nélküli változtatás joga fenntartva._
 
 _A szerkesztők és közreműködők törvénytisztelő állampolgárok, munkájukat a legnagyobb körültekintéssel végzik abban a tekintetben, hogy az ne sértsen semmilyen hatályos törvényt vagy jogszabályt, és ilyen kérdésekben nyitottak a békés vitarendezésre. Esetleges jogi észrevételt a karbantartói elérhetőségeken vagy a Github-on lehet jelezni, a sérteni vélt joghely pontos megjelölésével (tehát konkrétan megadni hogy mely tevékenység milyen módon vélhető hogy pontosan melyik törvény vagy jogszabály melyik részét sérti). Minden ilyen bejelentés megvizsgálásra és publikálásra kerül, és törvénysértő magatartás esetén a karbantartók teljes mértékben elkötelezettek a jogszerű helyzet és viselkedés mielőbbi és teljes körű visszaállítására._
+
+## Köszönetnyiltánítás
+A [GitHub commit history-n](https://github.com/hufilter/hufilter/graphs/contributors) kívül az alábbi személyek járultak hozzá (a Github előtt a szűrőben voltak közvetlenül listázva):
+
+* Erdős Árpád.
+* hdc
+* Keresztfalvi Béla
+* S.L.
+* Kovi
+* Bortnyák Roland
+* zamiere
+* Famlam
+* Ares2
+* Kovacs Attila
+
+Köszönet nekik érte! 
