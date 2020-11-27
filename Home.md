@@ -6,7 +6,7 @@
 This is a filter list for Adblock Plus for mostly hungarian sites. Probably not useful for you :) However you can try to reach the team in english, too.
 
 ## Mi a hufilter?
-A hufilter egy közösségi projekt, melynek célja egy olyan adblock szűrőlista létrehozása és karbantartása, amely arra készült, hogy a magyar nyelvű weboldalakról eltávolítsa a hirdetésket, az irritáló elemeket, valamint a különböző nyomkövető eszközöket. A hufilter technikailag egy szöveges szűrőszabály lista, amit egy reklámblokkoló tud felhasználni arra, hogy bizonyos elemek (pl. reklámokat, trackereket, stb) megjelenését vagy funkcionalitását letiltsa a megtekintett oldalakon.
+A hufilter egy közösségi projekt, melynek célja egy olyan adblock szűrőlista létrehozása és karbantartása, amely arra készült, hogy a magyar nyelvű weboldalakról eltávolítsa a hirdetésket, az irritáló elemeket, valamint a különböző nyomkövető eszközöket. A hufilter technikailag egy szöveges szűrőszabály lista, amit egy reklámblokkoló tud felhasználni arra, hogy bizonyos elemek (pl. reklámok, trackerek, stb) megjelenését vagy funkcionalitását letiltsa a megtekintett oldalakon.
 
 ### Milyen hufilter változatok vannak?
 
@@ -38,7 +38,7 @@ Többféle reklámblokkoló program létezik, az alábbi fejezetben segítünk e
 - Böngésző kiegészítők:
   - Ezek a reklámblokkolók kiegészítőként szolgálnak egy adott böngészőhöz (pl. Chrome vagy Firefox). Szépen teszik a dolgukat, szinte mindegyik ingyenes, azonban csak az adott böngészőben működnek és ezáltal ki is vannak szolgáltava annak, aki az adott böngészőt fejleszti (pl. Google).
     - Példák:
-      - Chromium alapú böngészőkhöz (ilyen pl. Google Chrome, Edge, Opera, stb.):
+      - Chromium alapú böngészőkhöz (ilyen pl. a Google Chrome, Edge, Opera, stb.):
         - [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=hu)
         - [AdGuard](https://chrome.google.com/webstore/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg?hl=hu)
         - [Adblock Plus](https://chrome.google.com/webstore/detail/adblock-plus-free-ad-bloc/cfhdojbkjhnklbpkdaibdccddilifddb?hl=hu)
@@ -48,7 +48,7 @@ Többféle reklámblokkoló program létezik, az alábbi fejezetben segítünk e
         - [Adblock Plus](https://addons.mozilla.org/hu/firefox/addon/adblock-plus/)
         - [Facebook Container](https://addons.mozilla.org/hu/firefox/addon/facebook-container/)  (ezt ajánlott telepíteni a reklámblokkoló mellé)
 - Hálózati szintű blokkolók:
-  - Ezek a blokkolók hálózati szinten működnek (pl. a router szintjén). Segítségükkel a különböző reklámszerverek, tracker szerverek tilthatók le. Ezek nem képesek úgynevezett kozmetikai szűrések végrehajtására, tehát ha lehetséges, ajánlott mellettük az eszközökre az előbb említett rendszerszintű vagy böngészőbővítmény verziók telepítése, amik a kozmetikai szűrést is el tudják végezni, így végeredményében a blokkolás minősége is jobb lesz.
+  - Ezek a blokkolók hálózati szinten működnek (pl. a router szintjén, vagyis hatással vannak minden eszközre, ami az adott routerhez kapcsolódik). Segítségükkel a különböző reklámszerverek, trackerek tilthatók le. Hátrányuk, hogy ezek csak "durva" szűrésre képesek, és nem tudnak úgynevezett kozmetikai szűrést végrehajtani, tehát pl. egy weboldalról kivenni a hirdetés helyét. Ha lehetséges, ajánlott mellettük használni a korábbiakban említett rendszerszintű vagy böngészőbővítmény verziókat is (ezeket az adott eszközökre kell telepíteni), amik a kozmetikai szűrést is el tudják végezni, így végeredményében a blokkolás minősége is sokkal jobb lesz.
   - Példák:
      - [AdGuard DNS](https://adguard.com/en/adguard-dns/overview.html)
      - [Pi-hole](https://pi-hole.net/)
@@ -58,6 +58,7 @@ Többféle reklámblokkoló program létezik, az alábbi fejezetben segítünk e
   - Lehetőség szerint rendszerszintű/hálózatszintű blokkolást is használj mobilhoz.
   - A mobilos Firefox támogatja a kiegészítőket, így az előbb felsorolt kiegészítők telepíthetők hozzá.
   - Használj olyan böngészőt, ami blokkolja a reklámokat, pl. Opera, Brave.
+  - Módosított program használata, pl. Androidra ilyen a [YouTube Vanced](https://vancedapp.com/), amiben nincs reklám.
 
 ### Megjegyzések
 - A fizetős programok meg vannak jelölve fizetősként a listában, próbaidő alatt kipróbálhatók. Döntsd el, neked megérik-e.
