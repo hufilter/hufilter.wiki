@@ -23,36 +23,43 @@ DNS szűrés:
 
 ## Picit a reklámblokkolókról
 
-Többféle reklámblokkoló program létezik, az alábbi fejezetben segítünk ezen nagyjából eligazodni.
+Többféle reklámblokkoló program létezik, az alábbi fejezetben segítünk ezeken nagyjából eligazodni.
 
-- Rendszerszintű blokkolók
+- Rendszerszintű blokkolók:
   - Ezek a programok operációs rendszer szinten blokkolják a reklámokat. A nagy előnyük, hogy nincsenek kiszolgáltatva a böngésző API-jának, ezáltal gyorsabbak is, valamint nem csak az adott böngészőt képesek szűrni, hanem a rendszeren futó valamennyi programot is (pl. mobilon az alkalmazásokon belül blokkolhatók hirdetések, vagy Windowson a Steam browseren belül).
   - Példák:
-     - Windows
-       - [AdGuard for Windows](https://adguard.com/en/adguard-windows/overview.html) (fizetős)
-     - Mac
-       - [AdGuard for Mac](https://adguard.com/en/adguard-mac/overview.html) (fizetős)
-     - Mobil
-       - [AdGuard for Android](https://adguard.com/en/adguard-android/overview.html) (fizetős)
-       - [Blokada](https://blokada.org/)
+     - ![](https://i.ibb.co/GvrHNW6/win.png) Windows
+       - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard for Windows](https://adguard.com/en/adguard-windows/overview.html) (fizetős)
+       - ![](https://i.ibb.co/P57DX8R/ad-ultimate.png) [AdBlocker Ultimate](https://adblockultimate.net/windows) (fizetős)
+     - ![](https://i.ibb.co/8XKrwts/apple.png) Mac
+       - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard for Mac](https://adguard.com/en/adguard-mac/overview.html) (fizetős)
+     - ![](https://i.ibb.co/8XKrwts/apple.png) iPhone (iOS)
+       - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard for iOS](https://adguard.com/en/adguard-ios/overview.html) (fizetős)
+       - ![](https://i.ibb.co/v1Z8GMv/ios-adblock.png) [AdBlock for iOS](https://apps.apple.com/hu/app/adblock/id691121579?l=hu) (fizetős, ne keverd a sima AdBlock-kal)
+     - ![](https://i.ibb.co/YcyHhHg/android.png) Android
+       - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard for Android](https://adguard.com/en/adguard-android/overview.html) (fizetős)
+       - ![](https://i.ibb.co/d7BM7X9/blokada.png) [Blokada](https://blokada.org/)
+       - ![](https://i.ibb.co/xgwM72L/ytvanced.png) [YouTube Vanced](https://vancedapp.com/) (egy módosított YT app, amiben nincs reklám)
 - Böngésző kiegészítők:
   - Ezek a reklámblokkolók kiegészítőként szolgálnak egy adott böngészőhöz (pl. Chrome vagy Firefox). Szépen teszik a dolgukat, szinte mindegyik ingyenes, azonban csak az adott böngészőben működnek és ezáltal ki is vannak szolgáltava annak, aki az adott böngészőt fejleszti (pl. Google).
     - Példák:
-      - Chromium alapú böngészőkhöz (ilyen pl. a Google Chrome, Edge, Opera, stb.):
-        - [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=hu)
-        - [AdGuard](https://chrome.google.com/webstore/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg?hl=hu)
-        - [Adblock Plus](https://chrome.google.com/webstore/detail/adblock-plus-free-ad-bloc/cfhdojbkjhnklbpkdaibdccddilifddb?hl=hu)
-      - Firefoxhoz:
-        - [uBlock Origin](https://addons.mozilla.org/hu/firefox/addon/ublock-origin/)
-        - [AdGuard](https://addons.mozilla.org/hu/firefox/addon/adguard-adblocker/)
-        - [Adblock Plus](https://addons.mozilla.org/hu/firefox/addon/adblock-plus/)
-        - [Facebook Container](https://addons.mozilla.org/hu/firefox/addon/facebook-container/)  (ezt ajánlott telepíteni a reklámblokkoló mellé)
+      - ![](https://i.ibb.co/gg324Kw/chromium.png) Chromium alapú böngészőkhöz (ilyen pl. a Google Chrome, Edge, Opera, stb.):
+        - ![](https://i.ibb.co/MskKKGZ/ublock.png) [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=hu)
+        - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard](https://chrome.google.com/webstore/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg?hl=hu)
+        - ![](https://i.ibb.co/VWkXHfW/abp.png) [Adblock Plus](https://chrome.google.com/webstore/detail/adblock-plus-free-ad-bloc/cfhdojbkjhnklbpkdaibdccddilifddb?hl=hu)
+        - ![](https://i.ibb.co/wy0Xqjm/ab.png) [AdBlock](https://chrome.google.com/webstore/detail/adblock-%E2%80%94-best-ad-blocker/gighmmpiobklfepjocnamgkkbiglidom?hl=hu)
+      - ![](https://i.ibb.co/3cg785T/firefox.png) Firefoxhoz és Firefox alapú böngészőkhöz:
+        - ![](https://i.ibb.co/MskKKGZ/ublock.png) [uBlock Origin](https://addons.mozilla.org/hu/firefox/addon/ublock-origin/)
+        - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard](https://addons.mozilla.org/hu/firefox/addon/adguard-adblocker/)
+        - ![](https://i.ibb.co/VWkXHfW/abp.png) [Adblock Plus](https://addons.mozilla.org/hu/firefox/addon/adblock-plus/)
+        - ![](https://i.ibb.co/wy0Xqjm/ab.png) [AdBlock](https://addons.mozilla.org/en-US/firefox/addon/adblock-for-firefox/)
+        - ![](https://i.ibb.co/C05vvsr/fbcontainer.png) [Facebook Container](https://addons.mozilla.org/hu/firefox/addon/facebook-container/)  (ezt ajánlott telepíteni a reklámblokkoló mellé)
 - Hálózati szintű blokkolók:
   - Ezek a blokkolók hálózati szinten működnek (pl. a router szintjén, vagyis hatással vannak minden eszközre, ami az adott routerhez kapcsolódik). Segítségükkel a különböző reklámszerverek, trackerek tilthatók le. Hátrányuk, hogy ezek csak "durva" szűrésre képesek, és nem tudnak úgynevezett kozmetikai szűrést végrehajtani, tehát pl. egy weboldalról kivenni a hirdetés helyét. Ha lehetséges, ajánlott mellettük használni a korábbiakban említett rendszerszintű vagy böngészőbővítmény verziókat is (ezeket az adott eszközökre kell telepíteni), amik a kozmetikai szűrést is el tudják végezni, így végeredményében a blokkolás minősége is sokkal jobb lesz.
   - Példák:
-     - [AdGuard DNS](https://adguard.com/en/adguard-dns/overview.html)
-     - [Pi-hole](https://pi-hole.net/)
-     - [AdGuard Home](https://adguard.com/en/adguard-home/overview.html)
+     - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard DNS](https://adguard.com/en/adguard-dns/overview.html)
+     - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard Home](https://adguard.com/en/adguard-home/overview.html)
+     - ![](https://i.ibb.co/qmmnw2Q/pihole.png) [Pi-hole](https://pi-hole.net/)
 
 - Mobiltelefonok célszerű beállítása:
   - Lehetőség szerint rendszerszintű/hálózatszintű blokkolást is használj mobilhoz.
@@ -124,8 +131,8 @@ _Mindennemű garancia, szavatosság, jótállás kizárva. Az előzetes értesí
 
 _A szerkesztők és közreműködők törvénytisztelő állampolgárok, munkájukat a legnagyobb körültekintéssel végzik abban a tekintetben, hogy az ne sértsen semmilyen hatályos törvényt vagy jogszabályt, és ilyen kérdésekben nyitottak a békés vitarendezésre. Esetleges jogi észrevételt a karbantartói elérhetőségeken vagy a Github-on lehet jelezni, a sérteni vélt joghely pontos megjelölésével (tehát konkrétan megadni hogy mely tevékenység milyen módon vélhető hogy pontosan melyik törvény vagy jogszabály melyik részét sérti). Minden ilyen bejelentés megvizsgálásra és publikálásra kerül, és törvénysértő magatartás esetén a karbantartók teljes mértékben elkötelezettek a jogszerű helyzet és viselkedés mielőbbi és teljes körű visszaállítására._
 
-## Köszönetnyiltánítás
-A [GitHub commit history-n](https://github.com/hufilter/hufilter/graphs/contributors) kívül az alábbi személyek járultak hozzá (a Github előtt a szűrőben voltak közvetlenül listázva):
+## Köszönetnyilvánítás
+A [GitHub közreműködőkön](https://github.com/hufilter/hufilter/graphs/contributors) kívül az alábbi személyek járultak hozzá (a GitHub előtt a szűrőben voltak közvetlenül listázva):
 
 * Erdős Árpád.
 * hdc
