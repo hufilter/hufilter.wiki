@@ -1,6 +1,9 @@
-![hufilter](https://i.ibb.co/QnscqN5/hufilter.png)
+&nbsp;
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hufilter/hufilter/master/assets/hufilter_logo.png" width="350px" alt="hufilter" />
+</p>
 
-# Üdv a hufilter honlapján!
+# Köszöntünk a hufilter wiki oldalán!
 
 ## For non-hungarian speakers
 This is a filter list for Adblock Plus for mostly hungarian sites. Probably not useful for you :) However you can try to reach the team in english, too.
