@@ -49,11 +49,13 @@ Többféle reklámblokkoló program létezik, az alábbi fejezetben segítünk e
       - ![](https://i.ibb.co/gg324Kw/chromium.png) Chromium alapú böngészőkhöz (ilyen pl. a Google Chrome, Edge, Opera, stb.):
         - ![](https://i.ibb.co/MskKKGZ/ublock.png) [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=hu)
         - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard](https://chrome.google.com/webstore/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg?hl=hu)
+        - ![](https://i.ibb.co/P57DX8R/ad-ultimate.png) [AdBlocker Ultimate](https://chrome.google.com/webstore/detail/adblocker-ultimate/ohahllgiabjaoigichmmfljhkcfikeof?hl=hu)
         - ![](https://i.ibb.co/VWkXHfW/abp.png) [Adblock Plus](https://chrome.google.com/webstore/detail/adblock-plus-free-ad-bloc/cfhdojbkjhnklbpkdaibdccddilifddb?hl=hu)
         - ![](https://i.ibb.co/wy0Xqjm/ab.png) [AdBlock](https://chrome.google.com/webstore/detail/adblock-%E2%80%94-best-ad-blocker/gighmmpiobklfepjocnamgkkbiglidom?hl=hu)
       - ![](https://i.ibb.co/3cg785T/firefox.png) Firefoxhoz és Firefox alapú böngészőkhöz:
         - ![](https://i.ibb.co/MskKKGZ/ublock.png) [uBlock Origin](https://addons.mozilla.org/hu/firefox/addon/ublock-origin/)
         - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard](https://addons.mozilla.org/hu/firefox/addon/adguard-adblocker/)
+        - ![](https://i.ibb.co/P57DX8R/ad-ultimate.png) [AdBlocker Ultimate](https://addons.mozilla.org/hu/firefox/addon/adblocker-ultimate/)
         - ![](https://i.ibb.co/VWkXHfW/abp.png) [Adblock Plus](https://addons.mozilla.org/hu/firefox/addon/adblock-plus/)
         - ![](https://i.ibb.co/wy0Xqjm/ab.png) [AdBlock](https://addons.mozilla.org/en-US/firefox/addon/adblock-for-firefox/)
         - ![](https://i.ibb.co/C05vvsr/fbcontainer.png) [Facebook Container](https://addons.mozilla.org/hu/firefox/addon/facebook-container/)  (ezt ajánlott telepíteni a reklámblokkoló mellé)
